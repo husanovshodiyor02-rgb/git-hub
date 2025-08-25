@@ -1,0 +1,45 @@
+.material{
+    padding: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 310px;
+}
+.material_left{
+    p{
+font-weight: 400;
+font-size: 18px;
+line-height: 167%;
+color: #4b5157;
+    }
+}
+.material_right{
+padding: 550px 0 0 0;
+h1{
+font-weight: 700;
+font-size: 20px;
+line-height: 125%;
+color: #262d33;
+}
+h2{
+font-weight: 700;
+font-size: 16px;
+line-height: 156%;
+color: #262d33;
+}
+p{
+font-weight: 400;
+font-size: 14px;
+line-height: 143%;
+color: #4b5157;
+}
+.mt{
+    display: flex;
+    gap: 7px;
+    p{
+font-weight: 400;
+font-size: 12px;
+line-height: 125%;
+color: #939699;
+    }
+}
+}

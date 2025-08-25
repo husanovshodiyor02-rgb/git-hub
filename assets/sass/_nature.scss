@@ -1,0 +1,45 @@
+.nature{
+    border: 1px solid #d9dadb;
+border-radius: 10px;
+width: 1140px;
+height: 625px;
+
+
+#ntimg{
+    border-radius: 8px 8px 0 0;
+    width: 1140px;
+height: 555px;
+}
+.nature_1{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+p{
+    padding: 10px;
+font-weight: 400;
+font-size: 14px;
+line-height: 143%;
+color: #4b5157;
+}
+}
+.nt_text{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+h4{
+font-weight: 400;
+font-size: 14px;
+line-height: 143%;
+color: #4b5157;
+}
+span{
+font-weight: 400;
+font-size: 12px;
+line-height: 125%;
+color: #939699;
+}
+}
+}
+
